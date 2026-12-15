@@ -1,0 +1,8 @@
+# Instalar con:  pip install -r requirements.txt
+# Python 3.10 o superior. En Google Colab ya vienen instaladas.
+polars>=1.0
+numpy
+matplotlib
+requests        # velas en vivo y bot
+notebook        # para abrir el notebook en tu computador
+ipykernel

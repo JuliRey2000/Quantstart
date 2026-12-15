@@ -1,0 +1,14 @@
+# Claves: nunca se suben
+.env
+
+# Se generan al ejecutar
+registros/
+diario_de_senales.csv
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
